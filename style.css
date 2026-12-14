@@ -261,3 +261,18 @@ html {scroll-padding-top: 100px}
 /* Keep snow in the top and bottom margins, clear of the consultation text. */
 .contact{position:relative;background-image:none}
 .contact::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 12px 8px,#ffffffd9 0 1px,transparent 1.6px),radial-gradient(circle at 58px 14px,#ffffffb3 0 1.4px,transparent 2px),radial-gradient(circle at 91px 6px,#ffffffa6 0 .8px,transparent 1.4px);background-size:127px 19px,173px 23px,149px 17px;mask-image:linear-gradient(#000 18px,transparent 18px,transparent calc(100% - 18px),#000 calc(100% - 18px));-webkit-mask-image:linear-gradient(#000 18px,transparent 18px,transparent calc(100% - 18px),#000 calc(100% - 18px))}
+
+@media (min-width:761px){
+ .ny-hero{
+   --offset:7vw;
+   background-position:calc(50% - var(--offset)) 20%;
+ }
+ .ny-hero::after{
+   content:"";position:absolute;inset:0;z-index:-2;pointer-events:none;
+   background:inherit;background-color:transparent;
+   background-position:50% 54%;
+   mask-image:linear-gradient(to left,#000 7.2%,transparent 10.8%);
+ }
+ .ny-last-letter .ny-tag{right:10%}
+}
+@media(min-width:761px){.ny-bold-phi{-webkit-text-stroke:.012em currentColor}}
