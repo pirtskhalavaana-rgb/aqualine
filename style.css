@@ -285,3 +285,10 @@ html {scroll-padding-top: 100px}
  .ny-last-letter .ny-tag{top:calc(.985em - var(--tag-size)*.0085);left:calc(50% - .02em);height:auto;aspect-ratio:1080/1333}
  .ny-last-letter .ny-tag .ny-original{position:static}
 }
+
+.ny-attached{display:none}
+@media(max-width:760px){
+ .ny-last-letter{color:transparent;width:.614em}
+ .ny-last-letter .ny-tag{display:none}
+ .ny-attached{display:block;position:absolute;left:0;top:.2em;width:.614em;height:7.065em;overflow:visible;pointer-events:none}
+}
