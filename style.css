@@ -276,3 +276,12 @@ html {scroll-padding-top: 100px}
  .ny-last-letter .ny-tag{right:10%}
 }
 @media(min-width:761px){.ny-bold-phi{-webkit-text-stroke:.012em currentColor}}
+.ny-last-letter .ny-tag{--drop:80px;--step:calc(var(--tag-size)*.01615)}
+.ny-last-letter .ny-tag .ny-original{display:block;position:absolute;bottom:0;left:0;width:100%;height:auto}
+.ny-last-letter .ny-tag::before{display:block;content:"";position:absolute;top:calc(-1 * var(--drop));bottom:auto;left:50%;transform:translateX(-50%);height:calc(var(--drop) - var(--tag-size)*.23426);width:var(--step);background:radial-gradient(circle,#ff9624 61%,transparent 70%) center bottom/100% var(--step) repeat-y}
+@media(max-width:760px){
+.ny-last-letter::after{display:none}
+ .ny-last-letter .ny-tag::before{display:none}
+ .ny-last-letter .ny-tag{top:calc(.985em - var(--tag-size)*.0085);left:calc(50% - .02em);height:auto;aspect-ratio:1080/1333}
+ .ny-last-letter .ny-tag .ny-original{position:static}
+}
